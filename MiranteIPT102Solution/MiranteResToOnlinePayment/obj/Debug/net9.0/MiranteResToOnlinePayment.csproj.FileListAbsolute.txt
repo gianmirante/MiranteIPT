@@ -1,0 +1,12 @@
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\bin\Debug\net9.0\MiranteResToOnlinePayment.deps.json
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\bin\Debug\net9.0\MiranteResToOnlinePayment.dll
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\bin\Debug\net9.0\MiranteResToOnlinePayment.pdb
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\MiranteResToOnlinePayment.csproj.AssemblyReference.cache
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\MiranteResToOnlinePayment.GeneratedMSBuildEditorConfig.editorconfig
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\MiranteResToOnlinePayment.AssemblyInfoInputs.cache
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\MiranteResToOnlinePayment.AssemblyInfo.cs
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\MiranteResToOnlinePayment.csproj.CoreCompileInputs.cache
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\MiranteResToOnlinePayment.dll
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\refint\MiranteResToOnlinePayment.dll
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\MiranteResToOnlinePayment.pdb
+D:\gian\MiranteIPT102Solution\MiranteResToOnlinePayment\obj\Debug\net9.0\ref\MiranteResToOnlinePayment.dll
